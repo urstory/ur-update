@@ -1,0 +1,19 @@
+* text=auto eol=lf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.ps1  text eol=crlf
+
+*.png  binary
+*.jpg  binary
+*.ico  binary
+*.icns binary
+*.zip  binary
+*.epub binary
+*.ttf  binary
+*.otf  binary
+*.woff binary
+*.woff2 binary
+
+# 서명하는 파일은 바이트 그대로 둔다(줄바꿈 변환 금지)
+v1/*.json -text
+v1/*.sig  -text
